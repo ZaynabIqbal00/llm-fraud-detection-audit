@@ -11,4 +11,4 @@ How well do zero-shot LLMs detect fraudulent banking messages in Roman Urdu comp
 - Measure precision, recall and F1 per language, and analyse the errors
 
 ## Timeline
-Experiments start after final exams (January 2027). Notebooks and results will be added here.
+Experiments start after final exams (Dec 2026). Notebooks and results will be added here.
